@@ -38,16 +38,23 @@ export default function AutorizacionesView() {
   }, []);
 
   const aprobarPropuesta = async (id: number, tipo: string) => {
+    // Mapeamos el tipo para que el backend lo entienda
+    // Si el frontend dice 'MENU', mandamos 'MENU_EVENTO'
+    const tipoBackend = tipo === 'MENU' ? 'MENU_EVENTO' : 'RECETA_NUEVA';
+  
     try {
       const response = await fetch(`/api/admin/propuestas/${id}/aprobar`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ tipo }), // Le decimos al backend exactamente qué es
+        body: JSON.stringify({ tipo: tipoBackend }), // <--- Ahora sí coinciden
       });
+  
       if (response.ok) {
+        alert("¡Propuesta autorizada con éxito! 🎉");
         cargarPropuestas(); 
       } else {
-        alert('Error al aprobar la propuesta');
+        const errorData = await response.json();
+        alert(`Error: ${errorData.error || 'No se pudo aprobar'}`);
       }
     } catch (error) {
       console.error('Error al aprobar propuesta:', error);

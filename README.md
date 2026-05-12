@@ -71,7 +71,7 @@ npm run seed
 npm run dev
 ```
 
-**¡Listo!** Accede a http://localhost:3000
+**¡Listo!** Accede a http://localhost:3001
 
 ---
 
@@ -144,7 +144,7 @@ npm run dev
 
 Abre tu navegador en: **http://localhost:3000**
 
----
+<!-- ---
 
 ## 📖 Uso de la Aplicación
 
@@ -399,4 +399,4 @@ Si tienes problemas, revisa:
 ---
 
 **Última actualización:** 19 de Marzo, 2026
-
+ -->
