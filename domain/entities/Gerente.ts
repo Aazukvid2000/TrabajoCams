@@ -1,0 +1,20 @@
+// domain/entities/Gerente.ts
+import { Usuario } from "./Usuario";
+import { Rol } from "@prisma/client";
+
+export class Gerente extends Usuario {//cajero es un usuario
+
+  constructor(
+    id: number | null,
+    nombre: string,
+    apellido: string,
+    telefono: string,
+    email: string,
+    contrasena: string,
+    
+    activo: boolean = true
+  ) {
+    super(id, nombre, apellido,telefono, email, contrasena, Rol.GERENTE, activo);
+  }
+
+}
