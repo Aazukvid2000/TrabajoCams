@@ -84,7 +84,7 @@ npm run dev
 | **[API_REFERENCE.md](API_REFERENCE.md)** | Referencia de todos los endpoints |
 | **[GITHUB_SETUP.md](GITHUB_SETUP.md)** | Guía para subir a GitHub |
 | **[IMPLEMENTATION_SUMMARY.md](IMPLEMENTATION_SUMMARY.md)** | Detalles técnicos de implementación |
-
+<!-- 
 ### Paso 3: Levantar MySQL con Docker
 
 Si tienes Docker instalado, ejecuta:
@@ -142,7 +142,7 @@ Esto crea:
 npm run dev
 ```
 
-Abre tu navegador en: **http://localhost:3000**
+Abre tu navegador en: **http://localhost:3000** -->
 
 <!-- ---
 
